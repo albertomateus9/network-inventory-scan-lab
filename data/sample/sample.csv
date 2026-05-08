@@ -1,0 +1,5 @@
+host,role,ports,status
+core-switch,switch,"22;80",online
+lab-ap-a,access-point,"80;443",online
+printer-lab,printer,"9100",online
+legacy-pc,workstation,"",offline
